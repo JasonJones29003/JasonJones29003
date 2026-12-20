@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi everyone, I'm JasonJones29003
 
-<!--
-**JasonJones29003/JasonJones29003** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer who enjoys tea
 
-Here are some ideas to get you started:
+Hello there! I'm a cloud engineer who enjoys dogs. Native Spanish, learning Korean.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Quick intro:** Software engineer · Kotlin & Android.
+
+**Away from the keyboard:** Loves basketball and coffee brewing. Will happily debate editor themes.
+
+**Things I build with:** OCaml, Elixir, Haskell, JavaScript & Node.js, C++ & Python, Dart, C#
+
+That's all for now — have a great day.
